@@ -1,0 +1,26 @@
+.profile {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.profile h2 {
+  margin-bottom: 15px;
+}
+
+.profile input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+.profile button {
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
